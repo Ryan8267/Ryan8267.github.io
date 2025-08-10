@@ -1,0 +1,60 @@
+body,
+html {
+  /* cover all of screen */
+  width: 100%;
+  height: 100%;
+  font-family: 'Montserrat', sans-serif;
+
+
+  /* copied from cc tricks - cover whole page, dont repeat image, keep centered and keep fixed*/
+  background: url(header.jpg) no-repeat center center fixed; 
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+
+h1{
+  font-size: 3rem;
+  color: white;
+}
+
+/* hr is line break to seperate content */
+hr {
+    /* margin all around, 20px top and bottom, auto to center horizontally */
+    margin: 20px auto;
+    color: #f51767;
+    border: 3px solid #F05F44;
+    /* don't cover whole page */
+    max-width: 65px;
+    opacity: 1;  
+}
+
+.buffer{
+  height: 10rem;
+}
+
+.btn{
+  font-weight: 700;
+  border-radius: 300px;
+  text-transform: uppercase;
+
+}
+
+/* editing bootstrap */
+.btn-primary{
+  background-color: #f51767;
+  border-color: #f51767;
+
+}
+
+.btn-primary:hover{
+  /* same color but bit darker */
+   background-color: #97043a;
+   border-color: #f51767;
+   /* grow slightly */
+   border-width: 4px;
+}
+.btn-xl{
+  padding: 1rem 2rem;
+}
